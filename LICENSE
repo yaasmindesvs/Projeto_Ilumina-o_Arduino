@@ -1,0 +1,12 @@
+Copyright (c) 2025 Maria Yasmin Ferreira Guilherme
+
+É concedida permissão, gratuitamente, a qualquer pessoa que obtenha uma cópia
+deste projeto e dos arquivos de documentação associados ao projeto, para
+utilizar o projeto sem restrições, sem limitação, os direitos de
+usar, copiar, modificar, publicar, distribuir e compartilhar
+cópias do projeto para fins educacionais ou de pesquisa, desde que os devidos
+créditos sejam atribuídos aos autores originais.
+
+Este projeto simula um Sistema de Iluminação Pública Inteligente utilizando
+um sensor LDR e LEDs no Tinkercad, onde as luzes acendem automaticamente à
+noite e se apagam durante o dia.
